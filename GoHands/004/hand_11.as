@@ -1,0 +1,17 @@
+package
+{
+   import flash.display.MovieClip;
+   import flash.display.Sprite;
+   
+   public dynamic class hand_11 extends Sprite
+   {
+      
+      public var theColor_ccHandMain:MovieClip;
+      
+      public function hand_11()
+      {
+         super();
+      }
+   }
+}
+

@@ -1,0 +1,14 @@
+package shock_fla
+{
+   import flash.display.MovieClip;
+   
+   public dynamic class eyeIris_L_20 extends MovieClip
+   {
+      
+      public function eyeIris_L_20()
+      {
+         super();
+      }
+   }
+}
+

@@ -1,0 +1,17 @@
+package
+{
+   import flash.display.MovieClip;
+   import flash.display.Sprite;
+   
+   public dynamic class propflathand_10_upper extends Sprite
+   {
+      
+      public var theColor_ccHandMain:MovieClip;
+      
+      public function propflathand_10_upper()
+      {
+         super();
+      }
+   }
+}
+
